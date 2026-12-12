@@ -1,0 +1,14 @@
+/home/ben-hattab/Desktop/random shit/gestioncommandes/src/main/java/com/gestion/gestioncommandes/GestioncommandesApplication.java
+/home/ben-hattab/Desktop/random shit/gestioncommandes/src/main/java/com/gestion/gestioncommandes/controller/ClientController.java
+/home/ben-hattab/Desktop/random shit/gestioncommandes/src/main/java/com/gestion/gestioncommandes/controller/OrderController.java
+/home/ben-hattab/Desktop/random shit/gestioncommandes/src/main/java/com/gestion/gestioncommandes/controller/ProductController.java
+/home/ben-hattab/Desktop/random shit/gestioncommandes/src/main/java/com/gestion/gestioncommandes/dto/CreateClientDTO.java
+/home/ben-hattab/Desktop/random shit/gestioncommandes/src/main/java/com/gestion/gestioncommandes/entity/Client.java
+/home/ben-hattab/Desktop/random shit/gestioncommandes/src/main/java/com/gestion/gestioncommandes/entity/Order.java
+/home/ben-hattab/Desktop/random shit/gestioncommandes/src/main/java/com/gestion/gestioncommandes/entity/OrderDetail.java
+/home/ben-hattab/Desktop/random shit/gestioncommandes/src/main/java/com/gestion/gestioncommandes/entity/Product.java
+/home/ben-hattab/Desktop/random shit/gestioncommandes/src/main/java/com/gestion/gestioncommandes/repository/ClientRepository.java
+/home/ben-hattab/Desktop/random shit/gestioncommandes/src/main/java/com/gestion/gestioncommandes/repository/OrderDetailRepository.java
+/home/ben-hattab/Desktop/random shit/gestioncommandes/src/main/java/com/gestion/gestioncommandes/repository/OrderRepository.java
+/home/ben-hattab/Desktop/random shit/gestioncommandes/src/main/java/com/gestion/gestioncommandes/repository/ProductRepository.java
+/home/ben-hattab/Desktop/random shit/gestioncommandes/src/main/java/com/gestion/gestioncommandes/services/ClientService.java

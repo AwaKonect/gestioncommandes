@@ -1,0 +1,14 @@
+com/gestion/gestioncommandes/controller/ProductController.class
+com/gestion/gestioncommandes/entity/Product.class
+com/gestion/gestioncommandes/entity/Order.class
+com/gestion/gestioncommandes/repository/ProductRepository.class
+com/gestion/gestioncommandes/controller/OrderController.class
+com/gestion/gestioncommandes/services/ClientService.class
+com/gestion/gestioncommandes/repository/ClientRepository.class
+com/gestion/gestioncommandes/controller/ClientController.class
+com/gestion/gestioncommandes/repository/OrderDetailRepository.class
+com/gestion/gestioncommandes/GestioncommandesApplication.class
+com/gestion/gestioncommandes/entity/Client.class
+com/gestion/gestioncommandes/repository/OrderRepository.class
+com/gestion/gestioncommandes/entity/OrderDetail.class
+com/gestion/gestioncommandes/dto/CreateClientDTO.class
